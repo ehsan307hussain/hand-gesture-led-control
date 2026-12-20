@@ -1,4 +1,12 @@
+# Python
 .venv/
 __pycache__/
 *.pyc
-.env
+
+# Editor settings
+.vscode/
+
+# ESP-IDF generated files
+build/
+managed_components/
+sdkconfig.old
